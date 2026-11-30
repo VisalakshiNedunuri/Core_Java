@@ -21,14 +21,14 @@ public class ArraysPractice7 {
 		int end=a.length-1;
 		int temp=0;
 		while(start<end) {
-			temp=arr[start];
-			arr[start]=arr[end];
-			arr[end]=temp;
+			temp=a[start];
+			a[start]=a[end];
+			a[end]=temp;
 			start++;
 			end--;
 		}
 		
-		System.out.println("Reverse of an array is "+Arrays.toString(arr));
+		System.out.println("Reverse of an array is "+Arrays.toString(a));
 
 	}
 
