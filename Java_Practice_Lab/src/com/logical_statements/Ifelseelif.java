@@ -9,7 +9,7 @@ public class Ifelseelif {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter your marks Percentage:");
 		double marksP=sc.nextDouble();
-		
+
 		if(marksP>100 || marksP<0) {
 			System.out.println("Invalid Marks");
 		}else if(marksP>=90) {
@@ -25,7 +25,7 @@ public class Ifelseelif {
 		}else {
 			System.out.println("Failed");
 		}
-		
+
 
 	}
 

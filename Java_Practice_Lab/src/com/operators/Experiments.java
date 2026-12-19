@@ -16,14 +16,14 @@ public class Experiments {
 		char k='A'*2;
 		char l='A'/2;
 		char m='A'%2;
-		
-		
+
+
 		int sum1=a+b;
 		int sum2=b+c;
 		int sum3=a+d;
 		//int sum4=a+e;
-		
-		
+
+
 		System.out.println(sum1);
 		System.out.println(sum2);
 		System.out.println(sum3);
@@ -45,7 +45,7 @@ public class Experiments {
 		System.out.println((char)(f+1));
 		System.out.println("*********************************************");
 */
-		
+
 		System.out.println("**********************************");
 		int x=2;
 		int y=3;
@@ -53,7 +53,7 @@ public class Experiments {
 		System.out.println("X="+x);
 		System.out.println("Y="+y);
 		System.out.println("Z="+z);
-		
+
 		System.out.println("**********************************");
 
 		int x1=0;
@@ -62,7 +62,7 @@ public class Experiments {
 		System.out.println("X1="+x1);
 		System.out.println("Y1="+y1);
 		System.out.println("Z1="+z1);
-		
+
 		System.out.println("**********************************");
 
 		int x2=5;
@@ -73,32 +73,32 @@ public class Experiments {
 		System.out.println("Y2="+y2);
 //		System.out.println("Z2="+z2);
 		System.out.println("Z22="+z22);
-		
+
 		System.out.println("**********************************");
 
-		
+
 		int x3=-2;
 		int y3=-5;
 		int z3=(x3++ * 2) - (y3 - 2) + ((x3--)- 4) + (y3++ * 4);
 		System.out.println("X3="+x3);
 		System.out.println("Y3="+y3);
 		System.out.println("Z3="+z3);
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 	}
 
 }

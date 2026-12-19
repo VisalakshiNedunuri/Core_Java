@@ -1,7 +1,7 @@
 package com.lab_practice;
 
 public class King {
-	
+
 	int monthly_salary=5000;
 	double gst=(monthly_salary*0.03);
 	double pf=(monthly_salary*0.02);
@@ -11,7 +11,7 @@ public class King {
 	double annual_net_salary=(monthly_net_salary*12);
 	double monthly_gst_pf_deduction=(gst+pf);
 	double yearly_gst_pf_deduction=(monthly_gst_pf_deduction*12);
-	
+
 
 	public static void main(String[] args) {
 		King obj=new King();

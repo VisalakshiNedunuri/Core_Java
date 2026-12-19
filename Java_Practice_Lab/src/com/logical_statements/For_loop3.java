@@ -9,7 +9,7 @@ public class For_loop3 {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter a number:");
 		int n=sc.nextInt();
-		
+
 		System.out.print("Odd Numbers are ");
 		for(int i=1;i<=n;i=i+2) {
 			if(i%2 !=0 && i!=0) {

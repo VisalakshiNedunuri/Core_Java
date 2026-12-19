@@ -30,7 +30,7 @@ public class AtmApplicationSystem {
                     System.out.println("2. Deposit Amount");
                     System.out.println("3. Withdraw Amount");
                     System.out.println("4. Exit");
-                    
+
                     System.out.print("Enter your choice: ");
                     choice = sc.nextInt();
 
@@ -96,7 +96,7 @@ public class AtmApplicationSystem {
                     System.out.println("2. Deposit Amount");
                     System.out.println("3. Withdraw Amount");
                     System.out.println("4. Exit");
-                    
+
                     System.out.print("Enter your choice: ");
                     choice = sc.nextInt();
 

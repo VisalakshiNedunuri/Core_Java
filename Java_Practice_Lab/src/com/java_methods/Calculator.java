@@ -6,7 +6,7 @@ public class Calculator {
 		System.out.println("Addition Operation called");
 		System.out.println("a + b="+(a+b));
 	}
-	
+
 	static void subtraction(int a,int b) {
 		System.out.println("Subtraction operation called");
 		System.out.println("a - b="+(a-b));
@@ -23,8 +23,8 @@ public class Calculator {
 		System.out.println("Modulus operation called");
 		System.out.println("a % b="+(a%b));
 	}
-	
-	
+
+
 
 	public static void main(String[] args) {
 		addition(200,300);

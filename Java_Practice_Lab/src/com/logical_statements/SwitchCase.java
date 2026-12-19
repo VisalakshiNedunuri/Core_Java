@@ -8,10 +8,10 @@ public class SwitchCase {
 	public static void main(String[] args) {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter jersey number: ");
-		
+
 		int jno=sc.nextInt();
-		
-		
+
+
 		switch(jno) {
 		case 7:
 			System.out.println("Mahendra Singh  Dhoni");
@@ -30,7 +30,7 @@ public class SwitchCase {
 			break;
 		default:
 			System.out.println("Entered jersey number not available:");
-		}	
+		}
 
 	}
 

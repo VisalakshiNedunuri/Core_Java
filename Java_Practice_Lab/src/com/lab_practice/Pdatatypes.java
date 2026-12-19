@@ -7,7 +7,7 @@ package com.lab_practice;
 //float =  6 to 7 decimal digits
 //double =  15 to 16 decimal digits
 public class Pdatatypes {
-	
+
 	byte b;
 	short s;
 	int i;
@@ -16,7 +16,7 @@ public class Pdatatypes {
 	double d;
 	char c;
 	boolean bo;
-	
+
 
 	//byte range = -128 to 127
 	byte b1=127;
@@ -41,7 +41,7 @@ public class Pdatatypes {
 	long l3=788489;
 	long l4='A';
 	long l5='$';
-	
+
 	//float =  6 to 7 decimal digits
 	float f1=4.25f;
 	float f2=34.25046056f;
@@ -55,19 +55,19 @@ public class Pdatatypes {
 	double d4=1;
 	double d5='A';
 	double d6=1.23456;
-	
+
 	char c1='A';
 	char c2='a';
 	char c3=99;
 	char c4=73;
 	char c5='7';
 	char c6='\u20B9';
-	
-	
+
+
 	boolean bo1=true;
 	boolean bo2=false;
-	
-	
+
+
 	byte by=100;
 	short sh=20000;
 	int in=100000;

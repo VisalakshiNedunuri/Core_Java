@@ -3,7 +3,7 @@ package com.java_constructors;
 //constructor chaining with three classes
 
 public class Cat extends Animals {
-	
+
 	Cat(){
 		this("Kitty");
 	}

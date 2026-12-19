@@ -8,7 +8,7 @@ public class Ifelseelif2 {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter ur age:");
 		int age=sc.nextInt();
-		
+
 		if(age<0) {
 			System.out.println("Invalid age");
 		}else if(age>=0 && age<=5) {
@@ -24,7 +24,7 @@ public class Ifelseelif2 {
 		}else if(age>60){
 			System.out.println("you are senior citizen ");
 		}
-		
+
 
 	}
 

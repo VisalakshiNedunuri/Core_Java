@@ -8,7 +8,7 @@ public class For_loop5 {
 	static boolean isPerfect(int n) {
 		boolean status=false;
 		int sum=0;
-		
+
 		for(int i=1;i<n;i++) {
 			if(n%i==0) {
 				sum=sum+i;
@@ -17,7 +17,7 @@ public class For_loop5 {
 				status=true;
 			}
 		}
-		
+
 		return status;
 	}
 
@@ -25,9 +25,9 @@ public class For_loop5 {
 		Scanner sc=new Scanner(System.in);
 		System.out.print("Enter a number:");
 		int n=sc.nextInt();
-		
+
 		boolean flag=isPerfect(n);
-		
+
 		if(flag) {
 			System.out.println("It is a Perfect number");
 		}else {

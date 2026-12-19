@@ -1,16 +1,16 @@
 package com.lab_practice;
-import java.math.BigInteger;
 import java.math.BigDecimal;
+import java.math.BigInteger;
 
 class Dog{
 	String name;
 	Dog(String name){
 		this.name=name;
 	}
-	
+
 }
 public class Odatatypes {
-	
+
 	String st;
 	StringBuffer stbu;
 	BigInteger bii;
@@ -19,27 +19,27 @@ public class Odatatypes {
 	Character ch;
 	Boolean bo;
 	Dog dog;
-	
-	
+
+
 	String s="vissu";
 	String s1= new String("lakshi");
 	StringBuffer sb= new StringBuffer("Suji");
-	
+
 	BigInteger bi=new BigInteger("1003848459835358305045643588535738326274673246");
 	BigDecimal bd=new BigDecimal("23242443545234234356.54356687845753223365476587");
-	
+
 	Integer i=1293;
 	Character c='a';
 	Character c1=65;
-	
+
 	Boolean b=true;
 	Dog d= new Dog("puppy");
-	
+
 
 	public static void main(String[] args) {
 		Odatatypes obj=new Odatatypes();
-		
-		
+
+
 		System.out.println("String default value:"+obj.st);
 		System.out.println("StringBuffer default value:"+obj.stbu);
 		System.out.println("BigInteger  default value:"+obj.bii);
@@ -48,7 +48,7 @@ public class Odatatypes {
 		System.out.println("character default value:"+obj.ch);
 		System.out.println("Boolean default  value:"+obj.bo);
 		System.out.println("Dog default value:"+obj.dog);
-		
+
 		System.out.println("*************************************");
 
 		System.out.println("String value : "+obj.s);
@@ -70,7 +70,7 @@ public class Odatatypes {
 		System.out.println("Multiplication of BigDecimal values bd*bd="+obj.bd.multiply(obj.bd));
 		System.out.println("Substraction of BigDecimal values bd-bd="+obj.bd.subtract(obj.bd));
 		System.out.println("Division of BigDecimal values bd/bd="+obj.bd.divide(obj.bd));
-		
+
 	}
 
 }

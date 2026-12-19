@@ -13,7 +13,7 @@ public class MagicNumber {
 		Scanner sc=new  Scanner(System.in);
 		System.out.println("Enter a number:");
 		int n=sc.nextInt();
-		
+
 		if(isMagic(n)) {
 			System.out.println("It is a Magic Number");
 		}else {
@@ -23,14 +23,14 @@ public class MagicNumber {
 	}
 	static boolean isMagic(int n) {
 		boolean status=false;
-		
+
 		int r=0;
 		int sum=0;
-		
+
 		if(n==1) {
 			status=true;
 		}
-		
+
 		while(n>9) {
 			sum=0;
 			while(n>0) {
@@ -39,26 +39,26 @@ public class MagicNumber {
 				sum=sum+r;
 			}
 			n=sum;
-			
+
 			if(count_number(sum)==1 && sum==1) {
 				status=true;
 			}else {
 				status=false;
 			}
 		}
-		
+
 		return status;
 	}
 	static int count_number(int n) {
 		int count=0;
 		int r=0;
-		
+
 		while(n>0) {
 			r=n%10;
 			count++;
 			n=n/10;
 		}
-		
+
 		return count;
 	}
 

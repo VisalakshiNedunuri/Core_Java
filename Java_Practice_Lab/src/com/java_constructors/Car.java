@@ -2,7 +2,7 @@ package com.java_constructors;
 
 public class Car extends  Vehicle{
 	int price;
-	
+
 	Car(String brand,int price){
 		super(brand);
 		System.out.println("Child constructor called");

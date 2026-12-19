@@ -11,7 +11,7 @@ public class Student4 {
 	int sid;
 	String sname;
 	int marks;
-	
+
 	Student4(int sid){
 		System.out.println("constructor with 1 arg called");
 		this.sid=sid;
@@ -30,26 +30,26 @@ public class Student4 {
 
 	public static void main(String[] args) {
         System.out.println("main method started");
-		
+
 		Student4 s=new Student4(1001);
 		System.out.println("Student id:"+s.sid);
 		System.out.println("Student name:"+s.sname);
 		System.out.println("Student marks:"+s.marks);
-		
+
 		System.out.println("*************************************");
-		
+
 		Student4 s1=new Student4(1001,"abc");
 		System.out.println("Student id:"+s1.sid);
 		System.out.println("Student name:"+s1.sname);
 		System.out.println("Student marks:"+s1.marks);
-		
+
 		System.out.println("*************************************");
-		
+
 		Student4 s2=new Student4(1001,"abc",98);
 		System.out.println("Student id:"+s2.sid);
 		System.out.println("Student name:"+s2.sname);
 		System.out.println("Student marks:"+s2.marks);
-		
+
 		System.out.println("main method ended");
 
 

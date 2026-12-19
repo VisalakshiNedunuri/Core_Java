@@ -9,11 +9,11 @@ public class ArraysPractice9 {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter the array size:");
 		int size=sc.nextInt();
-		
+
 		int[] arr=new int[size];
-		
+
 		System.out.println("Enter the elements:");
-		
+
 		for(int i=0;i<arr.length;i++) {
 			arr[i]=sc.nextInt();
 		}

@@ -5,7 +5,7 @@ public class Test4 {
 	int b=30;
 	static String c="abc";
 	String d="xyz";
-	
+
 	static void display1(){
 		System.out.println("This is first static block data:"+a);
 	}
@@ -27,5 +27,5 @@ public class Test4 {
 		obj.display4();
 
 	}
-	
+
 }

@@ -8,10 +8,10 @@ public class RailwayReservationSystem {
 		Scanner sc=new Scanner(System.in);
 	//	int[] seat=new int[10];
 		int[] seat= {0,0,1,1,0,0,1,1,1,0};
-		
-		
+
+
 		int choice;
-		
+
 		do {
 			System.out.println("********** Choose ur choice ***********");
 			System.out.println("1.seats availability");
@@ -22,8 +22,8 @@ public class RailwayReservationSystem {
 			System.out.println("**************************************");
 			System.out.print("Enter ur choice:");
 			choice=sc.nextInt();
-			
-			
+
+
 			switch(choice) {
 			case 1:
 				System.out.println("******** CHECHKING AVAILABILITY *************");
@@ -36,7 +36,7 @@ public class RailwayReservationSystem {
 				}
 				System.out.println("Total no of seats availale are "+count1);
 				break;
-				
+
 			case 2:
 				System.out.println("**********CHECHKING BOOKED SEATS***********");
 				int count2=0;
@@ -48,16 +48,16 @@ public class RailwayReservationSystem {
 				}
 				System.out.println("Total no of seats booked are "+count2);
 				break;
-				
+
 			case 3:
 				System.out.println("********** SEAT RESERVATION *******************");
 				System.out.print("Enter the seat number u want to book : ");
 				int seatNo=sc.nextInt();
-				
+
 				if(seatNo<1 || seatNo>seat.length) {
 					System.out.println("Invalid seat Number!!!");
 				}else {
-					
+
 					if(seat[seatNo-1]==1) {
 						seat[seatNo-1]=0;
 						System.out.println("Your reservation for  seat no "+(seatNo)+" is successful");
@@ -70,11 +70,11 @@ public class RailwayReservationSystem {
 				System.out.println("************ SEATS CANCELLATION *****************");
 				System.out.print("Enter the seat number want to cancel  : ");
 				int seatNum=sc.nextInt();
-				
+
 				if(seatNum<1 || seatNum>seat.length) {
 					System.out.println("Invalid seat Number!!!");
 				}else {
-					
+
 					if(seat[seatNum-1]==0) {
 						seat[seatNum-1]=1;
 						System.out.println("Your Cancellation for  seat no "+(seatNum)+" is successful");
@@ -102,7 +102,7 @@ public class RailwayReservationSystem {
                     System.out.println("Invalid response. Exiting program.");
                 }
             }
-			
+
 		}while(choice !=5);
 
 	}

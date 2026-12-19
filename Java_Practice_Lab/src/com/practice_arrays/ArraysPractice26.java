@@ -1,6 +1,5 @@
 package com.practice_arrays;
 
-import java.util.Arrays;
 import java.util.Scanner;
 
 //.Write a Java program to find the Kth largest element in an array.
@@ -14,7 +13,7 @@ public class ArraysPractice26 {
 		Scanner sc=new Scanner(System.in);
 		System.out.print("Enter k:");
 		int k=sc.nextInt();
-		
+
 		if (k < 1 || k > arr.length) {
             System.out.println("Invalid k value");
             return;
@@ -26,10 +25,10 @@ public class ArraysPractice26 {
 
             int max = Integer.MIN_VALUE;
 
-            for (int j = 0; j < arr.length; j++) {
+            for (int element : arr) {
 
-                if (arr[j] > max && arr[j] < largest) {
-                    max = arr[j];
+                if (element > max && element < largest) {
+                    max = element;
                 }
             }
 

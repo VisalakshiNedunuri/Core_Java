@@ -16,15 +16,15 @@ public class ArraysPractice29 {
 		Scanner sc=new Scanner(System.in);
 		System.out.print("Enter array size x=");
 		int x=sc.nextInt();
-		
+
 		int[] arr=new int[x];
         int n=arr.length;
-		
+
 		for(int i=0;i<n;i++) {
 			System.out.print("Enter arr["+(i+1)+"]=");
 			arr[i]=sc.nextInt();
 		}
-	
+
 		for(int i=1;i<n-1;i++) {
 			int sumR=0;
 			int sumL=0;

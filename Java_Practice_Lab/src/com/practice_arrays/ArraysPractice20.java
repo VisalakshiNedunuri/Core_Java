@@ -9,11 +9,11 @@ public class ArraysPractice20 {
 				{ {19,20,21},{22,23,24},{25,26,27} }
 		};
 
-		
-		for(int i=0;i<arr.length;i++) {
-			for(int j=0;j<arr[i].length;j++) {
-				for(int k=0;k<arr[i][j].length;k++) {
-					System.out.print(arr[i][j][k]+" ");
+
+		for (int[][] element : arr) {
+			for (int[] element2 : element) {
+				for(int k=0;k<element2.length;k++) {
+					System.out.print(element2[k]+" ");
 				}
 				System.out.println();
 			}

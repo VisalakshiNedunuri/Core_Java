@@ -11,7 +11,7 @@ public class For_loop6 {
 		System.out.println("Enter a number:");
 		int n=sc.nextInt();
 		System.out.println(FibNum(n));
-		
+
 
 	}
 	static String FibNum(int n) {
@@ -19,15 +19,15 @@ public class For_loop6 {
 		int a=0;
 		int b=1;
 		int c=0;
-		
+
 		System.out.print("fibonacci series :"+a+" "+b);
 		for(int i=0;i<n;i++) {
 			c=a+b;
 			fibnum=fibnum+c+" ";
 			a=b;
-			b=c;	
+			b=c;
 		}
-		
+
 		return fibnum;
 	}
 

@@ -16,19 +16,19 @@ public class ArraysPractice30 {
 		int x=sc.nextInt();
 		System.out.print("Enter coulmn size:");
 		int y=sc.nextInt();
-		
+
 		int[][] arr=new int[x][y];
 		int n=arr.length;
-		
+
 		for(int i=0;i<n;i++) {
 			for(int j=0;j<n;j++) {
 				System.out.print("Enter element arr["+i+","+j+"]=");
 				arr[i][j]=sc.nextInt();
 			}
 		}
-		
+
 		int sum=0;
-		
+
 		for(int i=0;i<n;i++) {
 			for(int j=0;j<n;j++) {
 				sum+=arr[i][j];

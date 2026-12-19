@@ -11,14 +11,14 @@ public class Animal {
 }
 class Dog{
 	Animal a=new Animal();
-	
+
 }
 
 class Cat{
 	Animal a=new Animal();
-	
+
 }
 class Monkey{
 	Animal a=new Animal();
-	
+
 }

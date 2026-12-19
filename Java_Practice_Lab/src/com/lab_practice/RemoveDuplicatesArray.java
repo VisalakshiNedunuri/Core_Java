@@ -12,26 +12,26 @@ public class RemoveDuplicatesArray {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter the size:");
 		int size=sc.nextInt();
-		
+
 		int[] arr=new int[size];
-		
+
 		System.out.println("Enter the elements:");
 		for(int i=0;i<size;i++) {
 			arr[i]=sc.nextInt();
 		}
-		
+
 		System.out.print("Array is "+Arrays.toString(arr));
-		
+
 		System.out.println();
-		
+
 		boolean[] visited=new boolean[size];
 		int[] temp=new int[size];
 		int k=0;
-		
+
 		for(int i=0;i<size;i++) {
 			if(visited[i]) {
 				continue;
-				
+
 			}
 			for(int j=i+1;j<size;j++) {
 				if(arr[i]==arr[j]) {
@@ -41,7 +41,7 @@ public class RemoveDuplicatesArray {
 			temp[k]=arr[i];
 			k++;
 		}
-		
+
 		System.out.println();
 		System.out.println("After removing duplicates:"+Arrays.toString(Arrays.copyOf(temp,k)));
 

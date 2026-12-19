@@ -2,24 +2,24 @@ package com.oopsPractice;
 
 //Encapsulation--> hiding the data  and providing controlled access using setters and  getters
 public class Student {
-	
+
 	private int studentid;
 	private String studentname;
 	private String gender;
 	private int age;
 	private int marks;
-	
-		
+
+
 	@Override
 	public String toString() {
 		return "Student [studentid=" + studentid + ", studentname=" + studentname + ", gender=" + gender + ", age="
 				+ age + ", marks=" + marks + "]";
-	
+
 	}
 	public int getStudentid() {
 		return studentid;
 	}
-	
+
 	public void setStudentid(int studentid) {
 		this.studentid = studentid;
 	}
@@ -43,7 +43,7 @@ public class Student {
 			this.age = age;
 		}else {
 			System.out.println("Age must be greater than 5");
-			
+
 		}
 	}
 	public int getMarks() {

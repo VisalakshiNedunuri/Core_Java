@@ -7,16 +7,16 @@ public class CharBooleanLiterals {
 	char c3='\u0040';
 	char c4='\t';
 	char c5='\u004f';
-	
+
 	//boolean literals
-	
+
 	boolean b=true;
 	boolean b1=false;
 
 	public static void main(String[] args) {
 		CharBooleanLiterals obj=new CharBooleanLiterals();
-		
-		
+
+
 		System.out.println("char Literals");
 		System.out.println(obj.c1);
 		System.out.println(obj.c2);

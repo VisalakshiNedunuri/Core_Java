@@ -8,13 +8,13 @@ public class PrimeNum1 {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter a number:");
 		int n=sc.nextInt();
-		
+
 		if(isPrime(n)) {
 			System.out.println("It is a prime number");
 		}else {
 			System.out.println("It is not a prime number");
 		}
-		
+
 
 	}
 	static boolean isPrime(int n) {

@@ -1,66 +1,63 @@
 package com.operators;
 
-import java.math.BigDecimal;
-import java.math.BigInteger;
-
 public class ArithmeticOperators {
 
 	public static void main(String[] args) {
-		
+
 		byte sum=10+20;
 		byte sub=20-15;
 		byte mul=6*3;
 		byte div=60/12;
 		byte mod=5/2;
-		
+
 		short sum1=20+10;
 		short sub1=30-20;
 		short mul1=3*12;
 		short div1=34/2;
 		short mod1=16/8;
-		
+
 		int sum2=12+4;
 		int sub2=13-3;
 		int mul2=3*5;
 		int div2=15/3;
 		int mod2=32/2;
-		
+
 		long sum3=12134+43535;
 		long sub3=57443-45466;
 		long mul3=553465*45656;
 		long div3=45664/2;
 		long mod3=435644644%5452;
-		
+
 		float sum4=12.34f+22.33f;
 		float sub4=455.64f-23.445f;
 		float mul4=4454.5f*3435.5f;
 		float div4=454.45f/45.2f;
 		float mod4=54765.4f%435.4f;
-		
+
 		double sum5=324545.545645+5465456.4645454;
 		double sub5=987687456.5656-543434.54654;
 		double mul5=5656465.6455*54534.5454;
 		double div5=9857655.565454/54354.545343;
 		double mod5=4358475.565%45345.45446;
-		
+
 		char sum6='A'+3;
 		char sub6='B'-'A';
 		char mul6='A'*'B';
 		char div6='B'/2;
 		char mod6='C'/2;
-		
+
 /*		boolean sum7=true+true;
 		boolean sub7=true-true;
 		boolean mul7=true*false;
 		boolean div7=true/true;
 		boolean mod7=false%false;
-	*/	
+	*/
 		String sum8="dhsj"+"dfhd";
 	/*	String sub8="kjghf"-"mfbfd";
 		String mul8="fdfn"*"fnbgb";
 		String div8="jfghh"/"fgb";
 		String mod8="fmgb"%"mbnvb";
-		
+
 		StringBuffer sum9=new StringBuffer("addf");
 		StringBuffer sum91=new StringBuffer("fsdfd");
 		StringBuffer sum911=new StringBuffer(sum9+sum91);
@@ -76,8 +73,8 @@ public class ArithmeticOperators {
 		StringBuffer mod9=new StringBuffer("addf");
 		StringBuffer mod91=new StringBuffer("fsdfd");
 		StringBuffer mod911=new StringBuffer(mod9%mod91);
-		
-		
+
+
 		BigInteger sum10=new BigInteger("25465465498675");
 		BigInteger sum101=new BigInteger("25465465498675");
 		BigInteger sum1011=new BigInteger(sum10+sum101);
@@ -93,7 +90,7 @@ public class ArithmeticOperators {
 		BigInteger mod10=new BigInteger("25465465498675");
 		BigInteger mod101=new BigInteger("25465465498675");
 		BigInteger mod1011=new BigInteger(mod10+mod101);
-		
+
 		BigDecimal sum11=new BigDecimal("2546546.5498675");
 		BigDecimal sum111=new BigDecimal("254654.65498675");
 		BigDecimal sum1111=new BigDecimal(sum11+sum111);
@@ -109,7 +106,7 @@ public class ArithmeticOperators {
 		BigDecimal mod11=new BigDecimal("25465465498675");
 		BigDecimal mod111=new BigDecimal("25465465498675");
 		BigDecimal mod1111=new BigDecimal(mod11+mod111);
-		
+
 */
 		System.out.println("****************byte****************");
 		System.out.println("Sum of two numbers:"+sum);

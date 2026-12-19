@@ -9,9 +9,9 @@ public class ArraysPractice22 {
 
 	public static void main(String[] args) {
 		int[] arr= {10, 2, 2,3, 5};
-		
+
 		int temp;
-		
+
 		for(int i=0;i<arr.length-1;i++) {
 			for(int j=0;j<arr.length-1-i;j++) {
 				if(arr[j]>arr[j+1]) {
@@ -22,7 +22,7 @@ public class ArraysPractice22 {
 			}
 		}
 		System.out.println(Arrays.toString(arr));
-		
+
 		int max1=arr[arr.length-1];
 		int min1=arr[0];
 		int max2=arr[arr.length-2];
@@ -32,7 +32,7 @@ public class ArraysPractice22 {
 		}
 		System.out.println("Second Max="+max2);
 		System.out.println("Second Min="+min2);
-		
+
 	}
 
 }

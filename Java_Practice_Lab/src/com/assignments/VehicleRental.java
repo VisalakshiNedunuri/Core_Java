@@ -1,22 +1,22 @@
 package com.assignments;
 
 class Vehicle{
-	
+
 	String brand;
 	String model;
 	double rentPerDay;
-	
+
 	public Vehicle(String brand, String model, double rentPerDay) {
 		super();
 		this.brand = brand;
 		this.model = model;
 		this.rentPerDay = rentPerDay;
 	}
-	
+
 	double calculateRentalCost(int days) {
         return rentPerDay * days;
     }
-	
+
 }
 
 class Car extends Vehicle{
@@ -26,8 +26,8 @@ class Car extends Vehicle{
         super(brand, model, rentPerDay);
         this.numberOfSeats = numberOfSeats;
     }
-	
-	
+
+
 }
 
 class LuxuryCar extends Car{
@@ -37,12 +37,13 @@ class LuxuryCar extends Car{
 		super(brand, model, rentPerDay, numberOfSeats);
 		this.chauffeurCharges=chauffeurCharges;
 	}
-	
+
+	@Override
 	double calculateRentalCost(int days) {
         return (rentPerDay + chauffeurCharges) * days;
     }
-	
-	
+
+
 }
 
 public class VehicleRental {

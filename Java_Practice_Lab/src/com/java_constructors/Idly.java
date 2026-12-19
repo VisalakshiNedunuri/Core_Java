@@ -5,7 +5,7 @@ package com.java_constructors;
 //It prevents code outside its own class from directly calling that constructor.
 //Private constructors are commonly used for three purposes.1.utility classes 2.singleton pattern 3.Factory methods
 public class Idly {
-	
+
 	Idly(){
 		System.out.println("No arg constructor called");
 	}
@@ -19,5 +19,5 @@ class Poori{
 	private Poori(){
 		System.out.println("Poori constructor called");
 	}
-	
+
 }

@@ -8,13 +8,13 @@ public class MagicNumber2 {
 		Scanner sc=new Scanner(System.in);
 		System.out.print("Enter a number:");
 		int n=sc.nextInt();
-		
+
 		if(isMagic(n)) {
 			System.out.println("It is a magic number");
 		}else {
 			System.out.println("It is not  a magic number");
 		}
-		
+
 
 	}
 	static boolean isMagic(int n) {

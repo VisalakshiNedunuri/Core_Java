@@ -12,12 +12,12 @@ class Student6 extends Person{
 	}
 	public static void main(String[] args) {
 		System.out.println("Main method  started");
-		
+
 		Student6 s=new Student6();
 		Person p=new Person();
-		
+
 		System.out.println("Main method ended");
-		
+
 	}
 }
 class Person{

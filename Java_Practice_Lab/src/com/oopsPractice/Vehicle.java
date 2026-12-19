@@ -8,22 +8,22 @@ package com.oopsPractice;
 //why we need inheritance when we have access modifiers to access data from one class to another class?
 //Because of inheritance we don't need to create n number of objects instead we use one object for accessing n number of classes.
 public class Vehicle {
-    
+
 	public static void main(String[] args) {
-		
+
 
 	}
 
 }
 
 class Car extends Vehicle{
-	
+
 }
 
 class Bike extends Vehicle{
-	
+
 }
 
 class Bus extends Vehicle{
-	
+
 }

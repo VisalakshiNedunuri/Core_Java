@@ -2,7 +2,7 @@ package com.java_constructors;
 
 public class Dog extends Animal {
 	String type;
-	
+
 	Dog(){
 		this("puppy");
 	}

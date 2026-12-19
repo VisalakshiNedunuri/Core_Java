@@ -18,11 +18,11 @@ public class AtmApplication1 {
 		System.out.println("Your current balance is "+balance);
 	}
 	static void depositBalance() {
-		
+
 		System.out.print("Enter the amount to deposit:");
 		Scanner sc=new Scanner(System.in);
 		double amount_to_deposit=sc.nextDouble();
-		
+
 		if(amount_to_deposit<=0) {
 			System.out.println("Invalid amount");
 		}else {
@@ -34,7 +34,7 @@ public class AtmApplication1 {
 		System.out.print("Enter the amount to withdraw:");
 		Scanner sc=new Scanner(System.in);
 		double amount_to_withdraw=sc.nextDouble();
-		
+
 		if(amount_to_withdraw>balance || balance==0) {
 			System.out.println("Insufficent amounts ");
 		}else {

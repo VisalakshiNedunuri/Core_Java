@@ -5,26 +5,26 @@ import java.util.Scanner;
 public class ArraysPractice27 {
 
 	public static void main(String[] args) {
-		
+
 		Scanner sc=new Scanner(System.in);
 		System.out.print("Enter row size:");
 		int x=sc.nextInt();
 		System.out.print("Enter column size:");
 		int y=sc.nextInt();
-		
+
 		int[][] arr=new int[x][y];
 		int n=arr.length;
-		
-		
+
+
 		for(int i=0;i<n;i++) {
 			for(int j=0;j<n;j++) {
 				System.out.print("Enter arr["+i+"]"+"["+j+"]=");
 				arr[i][j]=sc.nextInt();
 			}
 		}
-		
-	
-		
+
+
+
 		int temp;
 		for(int i=0;i<n;i++) {
 			for(int j=0;j<n/2;j++) {
@@ -47,7 +47,7 @@ public class ArraysPractice27 {
 			}
 			System.out.println();
 		}
-		
+
 
 	}
 

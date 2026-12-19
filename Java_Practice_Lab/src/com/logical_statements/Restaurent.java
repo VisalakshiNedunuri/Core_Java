@@ -15,19 +15,19 @@ public class Restaurent{
 		double vstsCost= 0;
 		double nvstsCost =0;
 		double dCost=0;
-		
+
 		do {
 			System.out.println("Enter the category:");
 			String catg=sc.next();
-			
+
 			switch(catg) {
 			case "veg" ->{
 				String vyn="";
-				
+
 				do {
 					System.out.println("Enter the item:");
 					String item=sc.next();
-					
+
 					switch(item) {
 					case "vb"->{
 						System.out.println("veg Biryani -500/-");
@@ -61,20 +61,20 @@ public class Restaurent{
 					}
 					default -> System.out.println("This item not available !!");
 					}
-					
+
 					System.out.println("Do u want to continue with the veg items...?Click Y for yes or N for no");
 					vyn=sc.next();
 				}while (vyn.equalsIgnoreCase("y"));
-				
+
 				System.out.println("Total Veg Cost is :"+vegCost);
 			}
 			case "non-veg" ->{
 				String nvyn = "";
-				
+
 				do {
 					System.out.println("Enter the item:");
 					String  item=sc.next();
-					
+
 					switch(item) {
 					case "cb" ->{
 						System.out.println("Chicken biryani - 650/-");
@@ -103,20 +103,20 @@ public class Restaurent{
 					}
 					default ->System.out.println("Entered item is not available");
 					}
-					
+
 					System.out.println("Do u want to continue with the nv items...?Click Y for yes or N for no");
 					nvyn=sc.next();
 				}while(nvyn.equalsIgnoreCase("y"));
-				
+
 				System.out.println("Total NV cost is : "+nvCost);
 			}
 			case "desserts" ->{
 				String desyn = "";
-				
+
 				do {
 					System.out.println("Enter the item:");
 					String  item=sc.next();
-					
+
 					switch(item) {
 					case "clc" ->{
 						System.out.println("Choco Lava Cake - 150/-");
@@ -150,20 +150,20 @@ public class Restaurent{
 					}
 					default ->System.out.println("Entered item is not available");
 					}
-					
+
 					System.out.println("Do u want to continue with the dessert items...?Click Y for yes or N for no");
 					desyn=sc.next();
 				}while(desyn.equalsIgnoreCase("y"));
-				
+
 				System.out.println("Total Desserts cost is : "+desCost);
 			}
 			case "veg-starters" ->{
 				String vstsyn = "";
-				
+
 				do {
 					System.out.println("Enter the item:");
 					String  item=sc.next();
-					
+
 					switch(item) {
 					case "gbm" ->{
 						System.out.println("Gobi Manchurian - 200/-");
@@ -190,23 +190,23 @@ public class Restaurent{
 						double tmCost=350;
 						vstsCost=vstsCost+tmCost;
 					}
-					
+
 					default ->System.out.println("Entered item is not available");
 					}
-					
+
 					System.out.println("Do u want to continue with the veg-starter items...?Click Y for yes or N for no");
 					vstsyn=sc.next();
 				}while(vstsyn.equalsIgnoreCase("y"));
-				
+
 				System.out.println("Total Desserts cost is : "+vstsCost);
 			}
 			case "non-veg-starters" ->{
 				String nvstsyn = "";
-				
+
 				do {
 					System.out.println("Enter the item:");
 					String  item=sc.next();
-					
+
 					switch(item) {
 					case "ct" ->{
 						System.out.println("Chicken Tikka - 350/-");
@@ -233,23 +233,23 @@ public class Restaurent{
 						double cmCost=150;
 						nvstsCost=nvstsCost+cmCost;
 					}
-					
+
 					default ->System.out.println("Entered item is not available");
 					}
-					
+
 					System.out.println("Do u want to continue with the Non-veg-starter items...?Click Y for yes or N for no");
 					nvstsyn=sc.next();
 				}while(nvstsyn.equalsIgnoreCase("y"));
-				
+
 				System.out.println("Total Desserts cost is : "+nvstsCost);
 			}
 			case "drinks" ->{
 				String dyn = "";
-				
+
 				do {
 					System.out.println("Enter the item:");
 					String  item=sc.next();
-					
+
 					switch(item) {
 					case "cc" ->{
 						System.out.println("Coco cola - 70/-");
@@ -286,23 +286,23 @@ public class Restaurent{
 						double limCost=40;
 						dCost=dCost+limCost;
 					}
-					
+
 					default ->System.out.println("Entered item is not available");
 					}
-					
+
 					System.out.println("Do u want to continue with the drinks...?Click Y for yes or N for no");
 					dyn=sc.next();
 				}while(dyn.equalsIgnoreCase("y"));
-				
+
 				System.out.println("Total Desserts cost is : "+dCost);
 			}
-			
+
 			default->System.out.println("Enter category is not available");
 			}
 			System.out.println("Do u want to continue with categories click Y for yes or N for no");
 			yn=sc.next();
 		}while(yn.equalsIgnoreCase("y"));
-		
+
 		System.out.println("Total cost is:"+(vegCost+ nvCost));
 
 	}

@@ -2,7 +2,7 @@ package com.java_constructors;
 
 //the private constructor can be called from inside the class itself.
 public class Bonda {
-	
+
 	private Bonda() {
 		System.out.println("Bonda constructor called");
 	}

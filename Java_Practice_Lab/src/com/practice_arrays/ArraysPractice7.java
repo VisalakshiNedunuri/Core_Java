@@ -7,8 +7,8 @@ public class ArraysPractice7 {
 
 	public static void main(String[] args) {
 		int[] arr= {2,5,3,8,4,7,9};
-		
-		
+
+
 		System.out.print("Reverse of a given array is ");
 		for(int i=arr.length-1;i>=0;i--) {
 			System.out.print(arr[i]+" ");
@@ -27,7 +27,7 @@ public class ArraysPractice7 {
 			start++;
 			end--;
 		}
-		
+
 		System.out.println("Reverse of an array is "+Arrays.toString(a));
 
 	}

@@ -20,22 +20,22 @@ public class ArraysPractice31 {
 		int x=sc.nextInt();
 		System.out.print("Enter coulmn size:");
 		int y=sc.nextInt();
-		
+
 		int[][] arr=new int[x][y];
 		int n=arr.length;
-		
+
 		for(int i=0;i<n;i++) {
 			for(int j=0;j<n;j++) {
 				System.out.print("Enter element arr["+i+","+j+"]=");
 				arr[i][j]=sc.nextInt();
 			}
 		}
-		
+
 		System.out.println("*****Each rows sums*****");
 		int rows=arr.length;
 		int columns=arr[0].length;
-		
-	
+
+
 		for(int i=0;i<rows;i++) {
 			int sum=0;
 			for(int j=0;j<columns;j++) {
@@ -43,7 +43,7 @@ public class ArraysPractice31 {
 			}
 			System.out.println("Row "+(i+1)+" sum = "+sum);
 		}
-		
+
 		System.out.println("*****Each Column sums*****");
 		for(int j=0;j<columns;j++) {
 			int sum=0;
@@ -52,7 +52,7 @@ public class ArraysPractice31 {
 			}
 			System.out.println("column "+(j+1)+" sum = "+sum);
 		}
-		
+
 		System.out.println("*****diagnol sum*****");
 		int sum=0;
 		for(int i=0;i<n;i++) {
@@ -62,9 +62,9 @@ public class ArraysPractice31 {
 				}
 			}
 		}
-		
+
 		System.out.println("Left Diagnol sum="+sum);
-		
+
 		int sum1 = 0;
 		for (int i = 0; i < rows; i++) {
 		    sum1 += arr[i][columns - 1 - i];

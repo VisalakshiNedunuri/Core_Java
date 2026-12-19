@@ -8,7 +8,7 @@ public class SwitchCase1 {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter a day:");
 		String day=sc.next();
-		
+
 		switch(day) {
 		case "mon" ->{
 			System.out.println("Monday's are lazy days to work");

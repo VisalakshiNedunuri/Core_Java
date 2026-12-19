@@ -5,10 +5,10 @@ public class ArraysPractice3 {
 
 	public static void main(String[] args) {
 		int[] arr= {12,34,56,234,65,23,56,43};
-		
+
 		//using for  loop
-		for(int i=0;i<arr.length;i++) {
-			System.out.println(arr[i]);
+		for (int element : arr) {
+			System.out.println(element);
 		}
 		System.out.println("****************************");
 		//using for each loop
@@ -26,7 +26,7 @@ public class ArraysPractice3 {
 		System.out.println(arr);//[I@2b2fa4f7
 		System.out.println(arr[0]);//12
 		System.out.println(arr.length);//8
-		
+
 		//printing even numbers in an array
 		for(int a:arr) {
 			if(a%2==0) {

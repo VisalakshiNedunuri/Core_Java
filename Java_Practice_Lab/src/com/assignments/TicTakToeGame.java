@@ -47,9 +47,9 @@ public class TicTakToeGame {
 	}
 
 	private static boolean isBoardFull() {
-		for (int i = 0; i < board.length; i++) {
-			for (int j = 0; j < board[i].length; j++) {
-				if(board[i][j]==' ') {
+		for (char[] element : board) {
+			for (char element2 : element) {
+				if(element2==' ') {
 					return false;
 				}
 			}
@@ -59,8 +59,8 @@ public class TicTakToeGame {
 
 	private static boolean checkWinner() {
 		// rows
-		for (int i = 0; i < board.length; i++) {
-			if (board[i][0] == player && board[i][1] == player && board[i][2] == player) {
+		for (char[] element : board) {
+			if (element[0] == player && element[1] == player && element[2] == player) {
 				return true;
 			}
 
@@ -84,10 +84,10 @@ public class TicTakToeGame {
 	private static void printBoard() {
 
 		System.out.println("-----------");
-		for (int i = 0; i < board.length; i++) {
+		for (char[] element : board) {
 			System.out.print("| ");
-			for (int j = 0; j < board[i].length; j++) {
-				System.out.print(board[i][j] + " |");
+			for (char element2 : element) {
+				System.out.print(element2 + " |");
 			}
 			System.out.println();
 			System.out.println("-----------");

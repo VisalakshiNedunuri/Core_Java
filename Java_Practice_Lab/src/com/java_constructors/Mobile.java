@@ -4,7 +4,7 @@ package com.java_constructors;
 //An instance initializer block executes once per object, before that object's constructor body.
 public class Mobile {
 	String brand;
-	
+
 	{
 		System.out.println("Instance block executed");
 	}

@@ -7,7 +7,7 @@ class Studentd{
 	int age;
 }
 public class FactoryMethod {
-	
+
 	Studentd getStudent() {
 		Studentd s1=new Studentd();
 		s1.sid=10001;
@@ -18,14 +18,14 @@ public class FactoryMethod {
 
 	public static void main(String[] args) {
 		System.out.println("main method started");
-		
+
 		FactoryMethod f=new FactoryMethod();
-		
+
 		Studentd s=f.getStudent();
 		System.out.println(s.sid);
 		System.out.println(s.sname);
 		System.out.println(s.age);
-		
+
 		f.sendStudentData(s);
 		System.out.println("main method ended");
 	}

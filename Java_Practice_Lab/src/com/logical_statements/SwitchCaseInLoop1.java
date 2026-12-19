@@ -11,7 +11,7 @@ public class SwitchCaseInLoop1 {
 		String yn="";
 		double vegCost = 0;
 		double nvCost = 0;
-		
+
 		do {
 			System.out.println("Enter the category:");
 			String catg=sc.next();
@@ -19,11 +19,11 @@ public class SwitchCaseInLoop1 {
 			switch(catg) {
 			case "veg" ->{
 				String vyn="";
-				
+
 				do {
 					System.out.println("Enter the item:");
 					String item=sc.next();
-					
+
 					switch(item) {
 					case "vb"->{
 						System.out.println("veg Biryani -500/-");
@@ -57,20 +57,20 @@ public class SwitchCaseInLoop1 {
 					}
 					default -> System.out.println("This item not available !!");
 					}
-					
+
 					System.out.println("Do u want to continue with the veg items...?Click Y for yes or N for no");
 					vyn=sc.next();
 				}while (vyn.equalsIgnoreCase("y"));
-				
+
 				System.out.println("Total Veg Cost is :"+vegCost);
 			}
 			case "non-veg" ->{
 				String nvyn = "";
-				
+
 				do {
 					System.out.println("Enter the item:");
 					String  item=sc.next();
-					
+
 					switch(item) {
 					case "cb" ->{
 						System.out.println("Chicken biryani - 650/-");
@@ -99,11 +99,11 @@ public class SwitchCaseInLoop1 {
 					}
 					default ->System.out.println("Entered item is not available");
 					}
-					
+
 					System.out.println("Do u want to continue with the nv items...?Click Y for yes or N for no");
 					nvyn=sc.next();
 				}while(nvyn.equalsIgnoreCase("y"));
-				
+
 				System.out.println("Total NV cost is : "+nvCost);
 			}
 			default->System.out.println("Enter category is not available");
@@ -111,7 +111,7 @@ public class SwitchCaseInLoop1 {
 			System.out.println("Do u want to continue with categories click Y for yes or N for no");
 			yn=sc.next();
 		}while(yn.equalsIgnoreCase("y"));
-		
+
 		System.out.println("Total cost is:"+(vegCost+ nvCost));
 
 	}

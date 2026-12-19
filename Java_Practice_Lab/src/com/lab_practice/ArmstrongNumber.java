@@ -9,7 +9,7 @@ public class ArmstrongNumber {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter a  number:");
 		int n=sc.nextInt();
-		
+
 		boolean status=isArmstrong(n);
 		if(status) {
 			System.out.println("It is an Armstrong number");
@@ -42,6 +42,6 @@ public class ArmstrongNumber {
 		}
 		return status;
 	}
-	
+
 
 }

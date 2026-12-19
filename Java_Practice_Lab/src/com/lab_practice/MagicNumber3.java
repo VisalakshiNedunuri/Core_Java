@@ -8,7 +8,7 @@ public class MagicNumber3 {
 		Scanner sc=new Scanner(System.in);
 		System.out.print("Enter a number:");
 		int n=sc.nextInt();
-		
+
 		if(isMagic(n)) {
 			System.out.println("It is a magic number");
 		}else {
@@ -17,7 +17,7 @@ public class MagicNumber3 {
 	}
 	static boolean isMagic(int n) {
 		boolean status=false;
-		
+
 		int r=0;
 		while(n>9) {
 			int sum=0;

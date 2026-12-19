@@ -7,11 +7,11 @@ public class ArraysPractice5 {
 		int[] arr= {1,2,4,5,2,4,2};
 		int sum=0;
 		int sum1=0;
-		for(int i=0;i<arr.length;i++) {
-			sum+=arr[i];
+		for (int element : arr) {
+			sum+=element;
 		}
 		System.out.println("Sum of numbers in an array using for loop:"+sum);
-		
+
 		for(int a:arr) {
 			sum1+=a;
 		}

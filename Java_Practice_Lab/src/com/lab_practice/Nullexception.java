@@ -4,9 +4,9 @@ class details{
 	int number=100;
 	String name="abcd";
 	int age=23;
-	
+
 	Address a=new Address();
-	
+
 }
  class Address{
 	 String city="kakinada";
@@ -16,9 +16,9 @@ class details{
 public class Nullexception {
 
 	public static void main(String[] args) {
-		
+
 		details obj=new details();
-		
+
 		System.out.println(obj.number);
 		System.out.println(obj.name);
 		System.out.println(obj.age);

@@ -8,7 +8,7 @@ public class ArraysPractice21 {
 
 	public static void main(String[] args) {
 		int[] arr= {10,2,4,5,6};
-		
+
 		int min=arr[0];
 		int max=arr[0];
 		for(int i=1;i<arr.length;i++) {
@@ -20,7 +20,7 @@ public class ArraysPractice21 {
 		}
 		System.out.println("Max="+max);
 		System.out.println("Min="+min);
-		
+
 
 	}
 

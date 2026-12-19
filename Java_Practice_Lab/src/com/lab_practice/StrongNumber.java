@@ -10,7 +10,7 @@ public class StrongNumber {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter a number:");
 		int n=sc.nextInt();
-		
+
 		boolean status=isStrongNum(n);
 		if(status) {
 			System.out.println("It is a Strong number");
@@ -21,11 +21,13 @@ public class StrongNumber {
 	}
 	static boolean isStrongNum(int n) {
 		boolean status=false;
-		if (n <= 0) return false;
+		if (n <= 0) {
+			return false;
+		}
 		int r=0;
 		int sum=0;
 		int original=n;
-		
+
 		while(n>0) {
 			r=n%10;
 			sum+=factorial(r);
@@ -36,16 +38,16 @@ public class StrongNumber {
 		}
 		return status;
 	}
-	
+
 	static int factorial(int num) {
 		int fact=1;
-		
+
 		for(int i=2;i<=num;i++) {
 			fact=fact*i;
 		}
 		return fact;
-		
+
 	}
-	
+
 
 }

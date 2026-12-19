@@ -39,8 +39,9 @@ class ContractEmployee extends Employee {
         super(employeeId, name, department, salary);
         this.contractDuration = contractDuration;
     }
-    
-    void displayDetails() {
+
+    @Override
+	void displayDetails() {
         super.displayDetails();
         System.out.println("Contract Duration: "
                            + contractDuration + " months");

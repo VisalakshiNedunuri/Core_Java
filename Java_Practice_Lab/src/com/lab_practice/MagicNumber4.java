@@ -6,9 +6,9 @@ package com.lab_practice;
 public class MagicNumber4 {
 
 	public static void main(String[] args) {
-		
+
 		int n=1000;
-		
+
 		System.out.println("The magic numbers are ");
 		for(int i=1;i<=1000;i++) {
 			if(isMagic(i)) {
@@ -16,13 +16,13 @@ public class MagicNumber4 {
 			}
 
 		}
-		
+
 
 	}
 	static boolean isMagic(int n){
 		boolean status=false;
 		int r=0;
-		
+
 		while(n>9) {
 			int sum=0;
 			while(n>0) {
@@ -36,7 +36,7 @@ public class MagicNumber4 {
 			status=true;
 		}
 		return status;
-		
+
 	}
 
 }

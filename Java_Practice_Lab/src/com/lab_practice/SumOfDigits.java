@@ -11,20 +11,20 @@ public class SumOfDigits {
 		Scanner sc=new Scanner(System.in);
 		System.out.print("Enter a number:");
 		int n=sc.nextInt();
-		
+
 		sod(n);
 
 	}
 	static void sod(int n) {
 		int r=0;
 		int  sum=0;
-		
+
 		while(n>0){
 		r=n%10;
 		n=n/10;
 		sum=sum+r;
 		}
-		
+
 		System.out.print("Sum of digits of a given number is "+sum);
 	}
 }

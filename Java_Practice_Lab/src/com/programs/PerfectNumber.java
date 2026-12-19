@@ -10,7 +10,7 @@ public class PerfectNumber {
 		Scanner sc=new Scanner(System.in);
 		System.out.print("Enter a number:");
 		int n=sc.nextInt();
-		
+
 		System.out.print("The perfect num4bers upto given number are : ");
 		for(int i=1;i<n;i++) {
 			if(PerfectNum(i)) {
@@ -19,11 +19,11 @@ public class PerfectNumber {
 		}
 
 	}
-	
+
 	static boolean PerfectNum(int n) {
 		int sum=0;
 		int j=1;
-		
+
 		while(j<n) {
 			if(n%j==0) {
 				sum +=j;

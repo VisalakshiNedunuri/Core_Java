@@ -10,22 +10,22 @@ public class CountEvenOddArray {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter the size of an array :");
 		int size=sc.nextInt();
-		
+
 		int[] arr=new int[size];
-		
+
 		System.out.println("Enter the elements of the array");
 		for(int i=0;i<arr.length;i++) {
 			arr[i]=sc.nextInt();
-			
+
 		}
 		System.out.print("Array is ");
 		System.out.println(Arrays.toString(arr));
-		
+
 		System.out.println();
-		
+
 		countEvenOdd(arr);
-		
-		
+
+
 
 	}
 	static void countEvenOdd(int[] arr) {
@@ -40,7 +40,7 @@ public class CountEvenOddArray {
 		}
 		System.out.println("Count of even numbers in the  given array is "+countEven);
 		System.out.println("Count of odd numbers in the given array is "+countOdd);
-		
+
 	}
 
 }

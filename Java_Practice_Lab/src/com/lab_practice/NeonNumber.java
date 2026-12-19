@@ -8,13 +8,13 @@ public class NeonNumber {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter a number:");
 		int n=sc.nextInt();
-		
+
 		if(isNeon(n)) {
 			System.out.println("It is a Neon number");
 		}else {
 			System.out.println("It is not a neon number");
 		}
-		
+
 	}
 	static boolean  isNeon(int n) {
 		boolean status=false;
@@ -24,7 +24,7 @@ public class NeonNumber {
 		if(sq<0) {
 			status=false;
 		}
-		
+
 		while(sq>0) {
 			r=sq%10;
 			sq=sq/10;
@@ -34,7 +34,7 @@ public class NeonNumber {
 			status=true;
 		}
 		return status;
-		
+
 	}
 
 }

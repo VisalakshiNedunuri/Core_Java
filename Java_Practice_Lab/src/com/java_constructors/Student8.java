@@ -6,7 +6,7 @@ package com.java_constructors;
 public class Student8 {
 	int sid;
 	String sname;
-	
+
 	Student8(int sid,String sname){
 		this.sid=sid;
 		this.sname=sname;
@@ -20,21 +20,21 @@ public class Student8 {
 		System.out.println("Copy constructor called");
 		System.out.println("Student id:"+sid);
 		System.out.println("Student name:"+sname);
-		
+
 	}
 
 	public static void main(String[] args) {
 		Student8 s1=new Student8(1001,"Abc");
 		Student8 s2=new Student8(s1);//copy constructor calling
-		
+
 		s2.sname="xyz";
 		System.out.println("Student name:"+s1.sname);
 		System.out.println("Student name:"+s2.sname);
-		
+
 		Student8 s3=s2;
 		System.out.println("Student s1 name:"+s1.sname);
 		System.out.println("Student s3 name:"+s3.sname);
-		
+
 
 	}
 

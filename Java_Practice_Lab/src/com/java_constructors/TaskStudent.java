@@ -1,19 +1,19 @@
 package com.java_constructors;
 
 public class TaskStudent{
-	
+
 	int studentId;
 	String studentName;
 	int marks;
-	
-	
+
+
 
 	TaskStudent() {
 		System.out.println("No arg constructor called ");
 		studentId=1001;
 		studentName="lucky";
 		marks=100;
-		
+
 	}
 
 	public static void main(String[] args) {

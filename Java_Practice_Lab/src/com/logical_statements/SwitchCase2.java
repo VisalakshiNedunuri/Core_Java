@@ -7,11 +7,11 @@ public class SwitchCase2 {
 	public static void main(String[] args) {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter marks P ");
-		
+
 		int marksP=sc.nextInt();
-		
+
 		String grade=switch(marksP/10) {
-		
+
 		case 9 ->{
 			System.out.println("It's very good result");
 			yield "Grade A";

@@ -11,23 +11,23 @@ public class Ifelse {
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter your age: ");
 		int age=sc.nextInt();
-		
+
 		if(age>=18) {
     		System.out.println("Congratulations");
 			System.out.println("You are eligible for voting or driving!!");
 		}else {
 			System.out.println("Not eligible");
 		}
-		
-/*	complie time error	
-		if(age>18) 
+
+/*	complie time error
+		if(age>18)
 			System.out.println("Congratulations");
 		    System.out.println("You are eligible for voting or driving!!");
 		else
 		    System.out.println("Not eligible"); */
-		
-		
-/*		if(age>18) 
+
+
+/*		if(age>18)
 		    System.out.println("You are eligible for voting or driving!!");
 		else
 		    System.out.println("Not eligible");

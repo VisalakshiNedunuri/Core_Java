@@ -1,12 +1,12 @@
 package com.java_constructors;
 
 public class Student7 extends Person1 {
-	
+
 	Student7(){
 		super("Ram");
 		System.out.println("Child 1-arg parameterized constructor");
 	}
-	
+
 
 	public static void main(String[] args) {
 		Student7 s=new Student7();
