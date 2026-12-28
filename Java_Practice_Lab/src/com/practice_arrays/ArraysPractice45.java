@@ -18,7 +18,7 @@ public class ArraysPractice45 {
 		Scanner sc=new Scanner(System.in);
 		System.out.print("Enter k=");
 		int k=sc.nextInt();
-		
+		k=k%n;
 		if(k>arr.length || k<0) {
 			System.out.println("Enter valid k ");
 		}
